@@ -2,19 +2,19 @@
 # Conditional build:
 %bcond_with	synctex		# SynxTeX support
 
-%define		_zathura_plugin_api	8
-%define		_zathura_plugin_abi	9
+%define		_zathura_plugin_api	9
+%define		_zathura_plugin_abi	10
 
 Summary:	A vi-like PDF reader
 Summary(hu.UTF-8):	Egy vi-szerű PDF olvasó
 Summary(pl.UTF-8):	Czytnik PDF podobny do vi
 Name:		zathura
-Version:	2026.10.23
+Version:	2026.12.22
 Release:	1
 License:	BSD-like
 Group:		Applications/Text
 Source0:	https://pwmt.org/projects/zathura/download/%{name}-%{version}.tar.xz
-# Source0-md5:	889fa7e8ffb2d39073f0085ca38c9384
+# Source0-md5:	cb346e3b688b9fd94e87ce397a2bee64
 Source1:	config.txt
 URL:		http://pwmt.org/projects/zathura
 BuildRequires:	cairo-devel
@@ -23,7 +23,7 @@ BuildRequires:	gcc >= 6:14
 BuildRequires:	gettext-tools
 BuildRequires:	girara-devel >= 2026.07.07
 BuildRequires:	glib2-devel >= 1:2.84
-BuildRequires:	gtk4-devel >= 4.12
+BuildRequires:	gtk4-devel >= 4.18
 BuildRequires:	intltool
 BuildRequires:	json-glib-devel
 BuildRequires:	libmagic-devel
@@ -47,7 +47,7 @@ Requires(post,postun):	desktop-file-utils
 Requires(post,postun):	gtk-update-icon-cache
 Requires:	girara >= 2026.07.07
 Requires:	glib2 >= 1:2.84
-Requires:	gtk4 >= 4.12
+Requires:	gtk4 >= 4.18
 Requires:	hicolor-icon-theme
 Requires:	libseccomp >= 2.5.5
 Requires:	sqlite3-libs >= 3.35.0
